@@ -1,14 +1,8 @@
 :root {
-  --bg: #06080b;
-  --ink: #f3e9c0;
-  --dim: #8f8a70;
-  box-sizing: border-box;
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  --bg: #0a2b34;
+  --ink: #f6efcf;
+  --dim: #9cc3c4;
   color-scheme: dark;
-}
-html {
-  scroll-padding-top: env(safe-area-inset-top, 0px);
 }
 html,
 body {
@@ -38,7 +32,7 @@ canvas {
   opacity: 0;
   transition: opacity 3s ease 1.5s;
   pointer-events: none;
-  text-shadow: 0 0 18px rgba(255, 230, 140, 0.5);
+  text-shadow: 0 0 18px rgba(255, 235, 150, 0.6);
 }
 .cap small {
   display: block;
