@@ -222,3 +222,131 @@ function genLily() {
   });
   return [head.geo(), body.geo()];
 }
+
+function glowTex(c) {
+  const k = document.createElement("canvas");
+  k.width = k.height = 128;
+  const x = k.getContext("2d"),
+    g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+  g.addColorStop(0, `rgba(${c},.6)`);
+  g.addColorStop(0.4, `rgba(${c},.18)`);
+  g.addColorStop(1, `rgba(${c},0)`);
+  x.fillStyle = g;
+  x.fillRect(0, 0, 128, 128);
+  return new THREE.CanvasTexture(k);
+}
+const haloTex = glowTex("255,240,170"),
+  bgTex = glowTex("120,230,230");
+function sprite(tex, op, sc, y) {
+  const s = new THREE.Sprite(
+    new THREE.SpriteMaterial({
+      map: tex,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+      transparent: true,
+      opacity: op,
+    }),
+  );
+  s.position.set(0, y, 0);
+  s.scale.set(sc, sc, 1);
+  return s;
+}
+function assemble(geos, m, halo) {
+  const g = new THREE.Group(),
+    hg = new THREE.Group();
+  hg.add(new THREE.Points(geos[0], m));
+  hg.rotation.x = 0.35;
+  if (halo) hg.add(sprite(haloTex, 0.6, 6, 0.7));
+  g.add(hg, new THREE.Points(geos[1], m));
+  g.userData.hg = hg;
+  return g;
+}
+const root = new THREE.Group();
+S.add(root);
+const variants = [genLily(), genLily(), genLily()],
+  flowers = [];
+[
+  [-3.8, 1.2, 0.6],
+  [3.9, 1.3, 0.6],
+  [-2.7, 0.4, 0.8],
+  [2.8, 0.2, 0.85],
+  [-4.8, -1.2, 0.7],
+  [5, -1, 0.72],
+  [-3, -2, 0.6],
+  [3.1, -2.2, 0.65],
+  [-3.5, -4, 0.55],
+  [3.7, -4.2, 0.55],
+  [0, -4.6, 0.5],
+  [-5.8, 1.2, 0.75],
+  [5.9, 1.4, 0.7],
+].forEach(([x, z, s], i) => {
+  const geos = variants[i % 3],
+    sx = i % 2 ? 1 : -1,
+    ry = (rnd() - 0.5) * 1.1,
+    tz = 0.25 + rnd() * 0.3;
+  const g = assemble(geos, mat, true);
+  g.position.set(x, G + 3.6 * s, z);
+  g.scale.set(s * sx, s, s);
+  g.rotation.y = ry;
+  const r = assemble(geos, matRef, false);
+  r.position.set(x, G - 3.6 * s, z);
+  r.scale.set(s * sx, -s, s);
+  r.rotation.y = ry;
+  g.userData.hg.rotation.z = tz;
+  r.userData.hg.rotation.z = tz;
+  root.add(g, r);
+  flowers.push({ g, r, tz, ph: rnd() * 6 });
+});
+const amb = Cloud();
+for (let j = 0; j < 2600; j++) {
+  const br = 0.4 + 0.6 * rnd();
+  amb.add(
+    (rnd() - 0.5) * 20,
+    G,
+    rnd() * 12 - 8,
+    [0.5 * br, 0.95 * br, 1 * br],
+    0.02 + 0.03 * rnd(),
+    0.55,
+    0,
+  );
+}
+[2, 3.5, 5.5, 7.5].forEach((rad) => {
+  for (let j = 0; j < 320; j++) {
+    const an = rnd() * 6.28;
+    amb.add(
+      Math.cos(an) * rad,
+      G,
+      -1.5 + Math.sin(an) * rad * 0.7,
+      [0.5, 0.9, 1],
+      0.025,
+      0.6,
+      0,
+    );
+  }
+});
+for (let r = 0; r < 6; r++) {
+  const y0 = rnd() * 3 - 0.5,
+    zz = -5 - r * 0.6;
+  for (let j = 0; j < 420; j++) {
+    const t = -11 + (22 * j) / 420;
+    amb.add(
+      t,
+      y0 + Math.sin(t * 0.55 + r * 1.7) * 0.6 + t * 0.03,
+      zz,
+      r % 2 ? [1, 0.92, 0.6] : [0.7, 1, 0.95],
+      0.03,
+      0.8,
+      0.12,
+    );
+  }
+}
+for (let j = 0; j < 300; j++)
+  amb.add(
+    (rnd() - 0.5) * 14,
+    rnd() * 5 - 2.2,
+    rnd() * 10 - 6,
+    [1, 0.9, 0.55],
+    0.05 + 0.05 * rnd(),
+    0.8,
+    0.25 + 0.5 * rnd(),
+  );

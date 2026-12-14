@@ -45,3 +45,13 @@ Still, I suppose there's something beautiful about turning even a little sadness
 On another note, I also updated the JavaScript today! I worked on making the background blue and started setting up the variables, proportions, and reflective glow for them, too. Little by little, everything is starting to come together.
 
 There's still a long way to go, but I'm excited to see what this becomes.
+
+# December 13th 2026, 11:47PM
+
+You fell asleep a couple minutes ago.. You're very adorable. If you don't remember, well, we had a really big conflict? this morning.. defenitily one of our worst ones ever.
+
+You lied about cheating! but i get it.. you wanted what's best for me. And I can respect that.. but that's never the solution. I love you with all my heart. I always will love you, through everything, no matter what. I'll always be there by your side. 
+
+Tommorow is my Comp Sci final exam so I won't have soo much to add tbh but i can get done quite a bit today.. it's just mainly reels and youtube videos regardless. 
+
+I love you so much Darling always :P
