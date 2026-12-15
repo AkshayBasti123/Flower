@@ -350,3 +350,98 @@ for (let j = 0; j < 300; j++)
     0.8,
     0.25 + 0.5 * rnd(),
   );
+
+//kneeling part
+const matSolid = new THREE.ShaderMaterial({
+  transparent: true,
+  uniforms: { uPx: uP },
+  vertexShader: `attribute float size;attribute vec3 color;uniform float uPx;varying vec3 vC;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;gl_PointSize=max(2.,size*uPx/-mv.z);vC=color;}`,
+  fragmentShader: `varying vec3 vC;void main(){if(length(gl_PointCoord-.5)>.5)discard;gl_FragColor=vec4(vC,.62);}`,
+});
+const fig = Cloud(),
+  nrm = (v) => {
+    const l = Math.hypot(v[0], v[1], v[2]) || 1;
+    return [v[0] / l, v[1] / l, v[2] / l];
+  },
+  cross = (a, b) => [
+    a[1] * b[2] - a[2] * b[1],
+    a[2] * b[0] - a[0] * b[2],
+    a[0] * b[1] - a[1] * b[0],
+  ];
+const LT = nrm([-0.5, 0.7, 0.6]),
+  RM = nrm([0.6, 0.2, -0.6]);
+const SKM = [0.82, 0.5, 0.32],
+  SKF = [0.93, 0.7, 0.57],
+  INK = [0.26, 0.28, 0.5],
+  BRN = [0.36, 0.25, 0.34],
+  BLZ = [0.84, 0.9, 1],
+  PINK = [1, 0.62, 0.74],
+  SHW = [1, 0.8, 0.88],
+  WHT = [1, 1, 1];
+function put(p, n, b, sz, gl) {
+  const d = Math.max(0, n[0] * LT[0] + n[1] * LT[1] + n[2] * LT[2]),
+    rm = Math.max(0, n[0] * RM[0] + n[1] * RM[1] + n[2] * RM[2]),
+    k = (0.42 + 0.8 * d) * (0.9 + 0.2 * rnd()) * (gl && rnd() < 0.08 ? 1.5 : 1);
+  fig.add(
+    p[0],
+    p[1],
+    p[2],
+    [
+      Math.min(1, b[0] * k + 0.05 * rm),
+      Math.min(1, b[1] * k + 0.22 * rm),
+      Math.min(1, b[2] * k + 0.22 * rm),
+    ],
+    sz,
+    1,
+    0,
+  );
+}
+function ell(c, r, n, b, o) {
+  o = o || {};
+  for (let i = 0; i < n; i++) {
+    const z = 2 * rnd() - 1,
+      a = rnd() * 6.283,
+      q = Math.sqrt(1 - z * z),
+      u = [q * Math.cos(a), z, q * Math.sin(a)],
+      j = o.j || 0;
+    const p = [
+      c[0] + r[0] * u[0] + (rnd() - 0.5) * j,
+      c[1] + r[1] * u[1] + (rnd() - 0.5) * j,
+      c[2] + r[2] * u[2] + (rnd() - 0.5) * j,
+    ];
+    if (o.f && !o.f(p)) continue;
+    put(p, nrm([u[0] / r[0], u[1] / r[1], u[2] / r[2]]), b, o.s || 0.05, o.g);
+  }
+}
+function tube(A, B, r0, r1, n, b, o) {
+  o = o || {};
+  const d = [B[0] - A[0], B[1] - A[1], B[2] - A[2]];
+  let e1 = cross(d, [0, 0, 1]);
+  if (Math.hypot(e1[0], e1[1], e1[2]) < 0.01) e1 = cross(d, [1, 0, 0]);
+  e1 = nrm(e1);
+  const e2 = nrm(cross(d, e1));
+  for (let i = 0; i < n; i++) {
+    const t = rnd(),
+      r = lerp(r0, r1, t),
+      a = rnd() * 6.283,
+      c = Math.cos(a),
+      s = Math.sin(a),
+      nn = [
+        c * e1[0] + s * e2[0],
+        c * e1[1] + s * e2[1],
+        c * e1[2] + s * e2[2],
+      ];
+    put(
+      [
+        A[0] + d[0] * t + nn[0] * r,
+        A[1] + d[1] * t + nn[1] * r,
+        A[2] + d[2] * t + nn[2] * r,
+      ],
+      nn,
+      b,
+      o.s || 0.05,
+      o.g,
+    );
+  }
+}
+const M = 1.4;

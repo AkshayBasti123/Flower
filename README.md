@@ -48,10 +48,32 @@ There's still a long way to go, but I'm excited to see what this becomes.
 
 # December 13th 2026, 11:47PM
 
-You fell asleep a couple minutes ago.. You're very adorable. If you don't remember, well, we had a really big conflict? this morning.. defenitily one of our worst ones ever.
+You fell asleep a couple of minutes ago. You're so very adorable, you know that? I wish you could see yourself sometimes, especially in the little moments like these.
 
-You lied about cheating! but i get it.. you wanted what's best for me. And I can respect that.. but that's never the solution. I love you with all my heart. I always will love you, through everything, no matter what. I'll always be there by your side. 
+If you don't remember, well, we had a pretty big conflict this morning. Definitely one of the worst ones we've ever had. It's strange how one morning can hold so many emotions, how two people who love each other so dearly can sometimes find themselves hurting one another.
 
-Tommorow is my Comp Sci final exam so I won't have soo much to add tbh but i can get done quite a bit today.. it's just mainly reels and youtube videos regardless. 
+You lied about cheating. And as much as that hurt me, I think I understand why you did it. You wanted what you thought was best for me, and perhaps, in your own way, you were trying to protect me. I can understand the intention behind that.. my love, but I hope you understand that lying could never be the solution. I'd much rather face an uncomfortable truth with you than be comforted by something that isn't real. I want us to be honest with each other, even when the truth is difficult.
 
-I love you so much Darling always :P
+But through all of this, one thing remains unchanged.. I love you. With all my heart, I do. And I always will. Through the difficult mornings, the misunderstandings, the tears, and even the moments when things feel a little too heavy. I want to be there beside you through all of it. I don't expect us to be perfect. I just hope we can keep learning how to love each other better.
+
+Tomorrow is my computer science final exam, so I probably won't have all that much to add, to be honest. Although I did manage to get quite a bit done today. It's mostly just been reels and YouTube videos regardless, LMAO. Not exactly the most productive way to spend my time, but oh well.
+
+Anyways, my darling, I hope you sleep peacefully. I hope tomorrow is gentle with you, and I hope you never forget just how deeply you are loved.
+
+I love you so much, darling. Always. :P
+
+# December 14th 2026, 10:26PM
+
+Hellooo, my love.
+
+You just went out to do something, and honestly, I don't even know what. But today I had my final exam for computer science. And well, I've already told you this, but I think I did okay. At least, I hope I did.
+
+To be honest, this journal has really turned into a venting page, LMAO. I never intended for it to become that, and I'm sorry if it seems like all I do here is pour out my thoughts and feelings. But maybe that's not such a bad thing. Maybe, in some way, these pages can become a little window into my mind, a way for you to understand how I feel about certain things, even the ones I struggle to say out loud.
+
+Anyways, you told me you shared earphones with Zayan. And as much as it infuriates me that you didn't tell me sooner, I want you to know that I still forgive you. I promise. I don't want you to mistake my frustration for a lack of love, because it could never be that.
+
+Listen, my love, I just want to be told things. Even the little things. I'm sure you already know that by now. The things that might seem insignificant to you can mean so much to me. It's not necessarily about what happened or how big or small it is. It's about knowing. About being included in the little corners of your life, even the ones you might not think twice about. I want to know the small, ordinary things, too, because they're a part of you, and I love you.
+
+But even if you don't always understand that, even if you forget sometimes, please know that my love for you won't ever change. Not over the little things, not over the misunderstandings, not over the moments when we fail to understand each other.
+
+I love you, and I promise I always will.
