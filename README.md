@@ -77,3 +77,25 @@ Listen, my love, I just want to be told things. Even the little things. I'm sure
 But even if you don't always understand that, even if you forget sometimes, please know that my love for you won't ever change. Not over the little things, not over the misunderstandings, not over the moments when we fail to understand each other.
 
 I love you, and I promise I always will.
+
+# December 16th, 11:16
+
+Hi Darling, I hope you're doing okay.
+
+Today wasn't the kindest of days for either of us. It's the day before your calculus exam, and somehow, things between us don't seem to be quite the way I had hoped they would be. Perhaps I'm not in the best of moods as I write this entry either. After all, you quite literally ignored me, leaving for the washroom without even taking me along. And although it may seem like such a little thing, I suppose it's one of those moments that reminds me that not every day will be filled with warmth and affection.
+
+But I suppose that's life, isn't it? And perhaps that's love, too.
+
+We've encountered our fair share of roadblocks, little storms, and moments where finding our way back to each other hasn't always been easy. Yet, somehow, at the end of it all, we always seem to find our way back. We may stumble, disagree, grow frustrated, or even spend a little while standing on opposite sides of a moment, but I hope we never lose sight of what we have.
+
+I hope that's how it continues to be. That even on the days when loving each other feels a little harder, we still choose to stay, to understand, and to find our way back into each other's arms.
+
+Because, Darling, I'm glad I get to experience all of it with you. Not just the beautiful days, the laughter, and the moments that make my heart feel full, but also the difficult ones. The disagreements, the misunderstandings, and the little imperfections that come with loving another person. I wouldn't trade any of it for a different story, nor would I wish to share this journey with anyone else.
+
+You make even the difficult parts worth experiencing. And through all the ups and downs, I'm grateful that it's still you. That, despite everything, I still get to call you mine.
+
+I don't expect every day to be perfect, Darling. I only hope that, through every imperfect day, we continue to find reasons to choose one another.
+
+I'm glad I still have you.
+
+I love you, Darling.
