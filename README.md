@@ -99,3 +99,18 @@ I don't expect every day to be perfect, Darling. I only hope that, through every
 I'm glad I still have you.
 
 I love you, Darling.
+
+# December 19th, 12:20AM
+Hiii my love,
+
+I hope you're having a lovely day today. How are you doing, my darling?
+
+I finished my exam, technically yesterday morning, and it was actually pretty easy. A little weight lifted off my shoulders, I suppose. Anyways, it seems we've managed to "resolve" some of the issues between us, in one way or another. At least, I think we have? Maybe? It feels that way, and I can only hope it stays that way. Regardless, I love you so, so much.
+
+Christmas is creeping closer, and I hope to have this finished before it arrives. Which, realistically, I most likely will. I just really want to give you more things to read, because you practically have nothing from me at the moment :< There's only so much I can write, though, and only so many hours in a day. Alas, I shall do what I can.
+
+Now, speaking of Christmas, I am genuinely, and I mean genuinely, wallahi cooked. I still have to buy you something, make you something, and somehow manage to wrap it all before the 23rd. Bro, it is actually so bad. I don't even know where to begin, let alone how I'm going to get it all done. But I suppose that's a problem for me to figure out, isn't it? I'll find a way. I always do, especially when it comes to you. I'm sure I have everything under control, my love. Or at least, that's what I'll keep telling myself until I do.
+
+I love you so much. More than these little entries could ever hope to express. And I hope, in some small way, that you can feel even a fraction of it whenever you read these words.
+
+Until next time, my love.

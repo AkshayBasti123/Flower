@@ -507,3 +507,32 @@ ell([px, py + 0.1, pz - 0.02], [0.3, 0.3, 0.29], 5200, HAIR, {
     j: 0.04,
   });
 });
+const HD=[M-.42,1.82,.3];
+tube([M-.5,1.68,.3],[M-.6,1.52,.3],.07,.075,300,SKF);ell(HD,[.22,.28,.23],3000,SKF);
+ell([HD[0],HD[1]+.05,HD[2]-.05],[.25,.29,.26],3500,BRN,{j:.06,f:p=>p[2]<HD[2]+.05||p[1]>HD[1]+.12});ell([HD[0]-.2,HD[1]+.12,HD[2]-.15],[.2,.2,.16],800,BRN,{j:.05});
+tube([HD[0]-.15,HD[1]-.1,HD[2]-.1],[M-.9,1.05,.1],.045,.03,350,BRN);
+tube([M-.6,1.52,.3],[M-1.45,.36,.34],.26,.27,2800,PINK,{g:1,s:.06});ell([M-.63,1.45,.5],[.1,.14,.05],400,SKF);
+tube([M-1.45,.36,.34],[M-3,.18,.5],.3,.34,3600,PINK,{g:1,s:.06});ell([M-3.1,.14,.55],[.45,.1,.36],900,PINK,{g:1,s:.06});ell([M-1.9,.12,.65],[.9,.08,.3],1800,PINK,{g:1,s:.06});
+tube([M-.65,1.45,.55],[M-.85,.9,.72],.07,.06,500,SKF);tube([M-.85,.9,.72],[M-.95,.3,.82],.06,.05,450,SKF);ell([M-.97,.2,.84],[.06,.09,.05],160,SKF);
+ell([M-.95,.38,.82],[.08,.07,.07],150,PINK,{g:1});ell([M-.92,.4,.86],[.05,.05,.05],100,WHT);
+tube([M-.6,1.55,.55],[M-2,.2,.95],.05,.08,700,SHW);
+const couple=new THREE.Group(),cg=fig.geo();couple.add(new THREE.Points(cg,matSolid));couple.position.set(0,G,.6);couple.scale.setScalar(.85);
+const cref=new THREE.Points(cg,matRef);cref.position.set(0,G,.6);cref.scale.set(.85,-.85,.85);root.add(couple,cref);
+const ch=sprite(haloTex,.4,9,G+1.6);ch.position.set(.2,G+1.6,-.4);root.add(ch);
+for(let j=0;j<600;j++){const an=rnd()*6.28,r=1.8+.6*rnd();amb.add(.2+Math.cos(an)*r*1.4,G,.8+Math.sin(an)*r*.5,[1,.9,.55],.03,.7,0);}
+root.add(new THREE.Points(amb.geo(),mat));
+const back=sprite(bgTex,.35,34,.5);back.position.z=-9;S.add(back);
+
+let dragY=0,down=false,lx=0;
+cv.addEventListener('pointerdown',e=>{down=true;lx=e.clientX;cv.setPointerCapture(e.pointerId);});
+cv.addEventListener('pointermove',e=>{if(!down)return;dragY=Math.max(-1,Math.min(1,dragY+(e.clientX-lx)*.005));lx=e.clientX;});
+cv.addEventListener('pointerup',()=>down=false);
+function size(){const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth,h=innerHeight,a=w/h;R.setPixelRatio(dpr);R.setSize(w,h,false);cam.aspect=a;
+  cam.position.set(0,1.1,a<1?Math.min(20,10*Math.pow(1/a,.7)):10);cam.lookAt(0,.1,0);cam.updateProjectionMatrix();uP.value=h*dpr/(2*Math.tan(cam.fov*Math.PI/360));}
+addEventListener('resize',size);size();
+const clk=new THREE.Clock();
+(function loop(){const t=clk.getElapsedTime();uT.value=t;
+  root.rotation.y=dragY+Math.sin(t*.2)*.1;
+  flowers.forEach(f=>{const z=f.tz+Math.sin(t*.6+f.ph)*.035;f.g.userData.hg.rotation.z=z;f.r.userData.hg.rotation.z=z;});
+  R.render(S,cam);requestAnimationFrame(loop);})();
+setTimeout(()=>document.getElementById('cap').classList.add('on'),300);
