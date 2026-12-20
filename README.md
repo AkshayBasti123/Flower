@@ -100,7 +100,7 @@ I'm glad I still have you.
 
 I love you, Darling.
 
-# December 19th, 12:20AM
+# December 18th, 11:30AM
 Hiii my love,
 
 I hope you're having a lovely day today. How are you doing, my darling?
@@ -114,3 +114,24 @@ Now, speaking of Christmas, I am genuinely, and I mean genuinely, wallahi cooked
 I love you so much. More than these little entries could ever hope to express. And I hope, in some small way, that you can feel even a fraction of it whenever you read these words.
 
 Until next time, my love.
+
+# December 19th 10:10PM
+Hello, darling...
+
+I hope you're having a good day. I hope you're reading this, and that, by some little miracle, we haven't broken up yet.
+
+If we haven't, then I can say with all my heart that it puts the biggest smile on my face. Truly..
+
+Today was an interesting day, to say the least. We watched Doomsday, got pizza, spent time together in your basement, and made another little memory for us to keep. It was a lovely day, one I'll be happy to look back on. But then, of course, came the reminder of a certain somebody...
+
+I'm so sorry, darling. I really am. I wish I could be a better boyfriend for you. You tell me it isn't me, that it's you, but sometimes I can't help feeling that it really is me. I wish I could take away every little worry, every doubt, and every thought that makes your heart feel heavy. If only loving you were enough to make all those feelings disappear.
+
+I love you so much. More than I could ever properly put into words. I just want you to stop worrying about her. I know that's easier said than done, but I hope that, with time, you'll find peace in knowing that you're my special someone.
+
+You always have been, and I hope you always will be.
+
+Out of all the people in this world, it's you I want beside me. It's you I want to laugh with, make memories with, grow old with, and share all the little ordinary days with. I don't want a love that only lasts for the pretty moments. I want one that stays through the difficult ones, too.
+
+So, darling, please be my special someone. Not just today, not just tomorrow, but forever.. until the very last day we get to spend together. I hope that when you read this, we're still choosing each other.
+
+I love you so, so much, darling. -Akshay<3
