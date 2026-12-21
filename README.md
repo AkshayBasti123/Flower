@@ -78,7 +78,7 @@ But even if you don't always understand that, even if you forget sometimes, plea
 
 I love you, and I promise I always will.
 
-# December 16th, 11:16
+# December 16th 2026, 11:16
 
 Hi Darling, I hope you're doing okay.
 
@@ -100,7 +100,7 @@ I'm glad I still have you.
 
 I love you, Darling.
 
-# December 18th, 11:30AM
+# December 18th 2026, 11:30AM
 Hiii my love,
 
 I hope you're having a lovely day today. How are you doing, my darling?
@@ -115,7 +115,7 @@ I love you so much. More than these little entries could ever hope to express. A
 
 Until next time, my love.
 
-# December 19th 10:10PM
+# December 19th 2026, 10:10PM
 Hello, darling...
 
 I hope you're having a good day. I hope you're reading this, and that, by some little miracle, we haven't broken up yet.
@@ -135,3 +135,23 @@ Out of all the people in this world, it's you I want beside me. It's you I want 
 So, darling, please be my special someone. Not just today, not just tomorrow, but forever.. until the very last day we get to spend together. I hope that when you read this, we're still choosing each other.
 
 I love you so, so much, darling. -Akshay<3
+
+# December 20th 2026, 10:15PM
+
+Helloo, my love..
+
+Today was a bit of an emotional rollercoaster, as so many days seem to be lately... I think we both got a little carried away with our feelings, but perhaps I got a little more carried away than you did.. And for that, I'm sorry..
+
+I hope you know that so much of what I do, every little choice I make, and every way I try to grow, has you somewhere in mind. I find myself wanting to be better, to do better, and to become someone who can love you in all the ways you deserve. Sometimes though, it feels like even all that isn't enough.. But maybe that's something I'm still learning to understand!
+
+I've come to realize that we're both growing in this relationship. We're two people learning, stumbling, making mistakes, and slowly becoming better.. not just for ourselves but for each other. And I think there's something beautiful about that. Even on the days when loving each other feels a little harder than usual.
+
+I know these past few days haven't been the easiest, but I truly believe there are softer days waiting for us. Days filled with more laughter, more understanding, more patience, and a little less overthinking. New year, new us right!...I hope so.
+
+More than anything, I hope we get to keep choosing each other. I hope we get to carry this love into the new year, and then into all the years that follow. I hope there's still so much more of us left to discover, so many more memories to make, and so many more little moments where I get to look at you and think how lucky I am to have you.
+
+And if life ever decides that our paths aren't meant to walk together forever(which i pray everyday we dont), I hope you know that it won't make any of this less meaningful. I'll still be grateful that I got to love you, that I got to know you, and that for a little while, our worlds got to be each other's.
+
+I hope you're reading this. I hope you know how much you mean to me. And I hope, even on the days when I struggle to show it, you never have to question that my heart is full of love for you.
+
+I love you, bugaboo. — Akshay

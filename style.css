@@ -44,3 +44,24 @@ canvas {
 .cap.on {
   opacity: 1;
 }
+.title {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: calc(26px + env(safe-area-inset-top, 0px));
+  margin: 0;
+  text-align: center;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ink);
+  font-size: clamp(30px, 6vw, 56px);
+  letter-spacing: 0.05em;
+  opacity: 0;
+  transition: opacity 3s ease 0.5s;
+  pointer-events: none;
+  text-shadow: 0 0 22px rgba(255, 235, 150, 0.65);
+}
+.title.on {
+  opacity: 1;
+}
