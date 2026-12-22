@@ -155,3 +155,25 @@ And if life ever decides that our paths aren't meant to walk together forever(wh
 I hope you're reading this. I hope you know how much you mean to me. And I hope, even on the days when I struggle to show it, you never have to question that my heart is full of love for you.
 
 I love you, bugaboo. — Akshay
+
+# December 22nd 2026, 3:38PM
+
+Today's entry could very possibly be the last one, so I think I'm going to try and make this one a little more meaningful than the rest...!
+
+Hey! How are you? We’ve probably already seen each other by now, assuming I did decide to give this to you on the 23rd.. I hope you enjoyed my gift! And, more importantly I hope we're doing okay, that we're happy, and that we're still finding our way through this little thing we call love.
+
+Today has been a really good day. You had your last exam, and we got to spend some time together on call, just enjoying each other's company. It's funny how something so simple can make life feel so wonderful. Sometimes, I wish I could just bottle up days like these and keep them somewhere safe, so I could come back to them whenever I wanted.
+
+Oh, and I probably already told you this, but I lied about writing my cousins a letter. I was actually writing yours LMAOO. My bad about that again. I really hope you like this little project I've made for you. It's taken up so much of my time, but honestly, every second has been worth it. I absolutely love how it turned out. I think it's beautiful, well, at least I do. Hopefully you thought so too!
+
+I love you so much, darling. We've been through quite a lot lately, haven't we? And through all of it, I just want you to know how thankful I am for you. For your patience, your kindness, your love, and all the little things you do for me every single day. I don't think I could ever properly put into words just how much you mean to me, but I suppose that's part of why I've enjoyed writing all these entries so much. Sometimes, words are the closest thing we have to holding onto a moment.
+
+I promise to keep loving you, to keep appreciating you, and especially, to keep writing to you. This little project has been such a lovely use of my time, and I'm so grateful I've had a reason to fill all these pages, and lines of code, with thoughts of you. I hope that, whenever you read them, and look at the project, you can feel even a fraction of the love I had while making this.
+
+Thank you for being you. Thank you for being in my life. And thank you for giving me so many things worth writing about.
+
+I love you, darling. More than these files(lol) could ever hold.
+
+Till I next write to you,
+
+Akshay
